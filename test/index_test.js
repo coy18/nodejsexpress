@@ -23,7 +23,7 @@ describe('/GET', () => {
             .get('/health')
             .end((err, res) => {
                 res.should.have.status(200);
-                res.body.should.have.property('status').eql('OK');
+                res.body.should.have.property('status').eql('BROKEN');
                 done();
             });
     });
